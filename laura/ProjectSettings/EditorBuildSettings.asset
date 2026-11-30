@@ -9,10 +9,19 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/Boot.unity
+    path: Assets/Scenes/_Boot.unity
     guid: 0755d42733fdc024184e9c979b4b740b
   - enabled: 1
     path: Assets/Scenes/SelecaoRobos.unity
     guid: 26cab9b0d0b9b36438f1373040199ee3
+  - enabled: 1
+    path: Assets/Scenes/Gameplay.unity
+    guid: 99be950345127c046aaa138d5993bed2
+  - enabled: 1
+    path: Assets/Scenes/GUI.unity
+    guid: f3a8afeb0244fe1499b317878608f1da
+  - enabled: 1
+    path: Assets/Scenes/Vitoria.unity
+    guid: a58dcba3f9f3d904aae2c9db7fec1a59
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

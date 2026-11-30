@@ -12,13 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 513d1b5acded21e41ab4277ba9572502, type: 3}
   m_Name: Robo_Tanque
   m_EditorClassIdentifier: Assembly-CSharp::RoboData
-  nomeRobo: 
-  prefabVisual: {fileID: 0}
-  materialPrimario: {fileID: 0}
-  materialSecundario: {fileID: 0}
-  escala: 1
-  massa: 1.5
+  nomeRobo: Neymar
+  descricao: 
+  prefabRobo: {fileID: 3616565383116500326, guid: 21f499aeee0d8d241aea39ce8d9063d6, type: 3}
+  materialPrimario: {fileID: 2100000, guid: a4d040ed7476db442a9e6357965bc0ea, type: 2}
+  materialSecundario: {fileID: 2100000, guid: 3004f13cdd9e75246bb6f095137b05b2, type: 2}
   velocidadeBase: 8
+  massa: 1.5
+  escala: 1
   forcaEmpurraoBase: 15
   alcanceEmpurrao: 3.5
   tempoRecargaEmpurrao: 2.5

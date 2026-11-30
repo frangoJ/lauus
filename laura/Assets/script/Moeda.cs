@@ -2,14 +2,17 @@ using UnityEngine;
 
 public class Moeda : MonoBehaviour
 {
+    public float velocidadeRotacao = 120f;
+
     private void Update()
     {
-        transform.Rotate(0f, 90f * Time.deltaTime, 0f);
+        transform.Rotate(Vector3.up, velocidadeRotacao * Time.deltaTime, Space.World);
     }
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.TryGetComponent<RoboController>(out var robo))
+        RoboController robo = other.GetComponentInParent<RoboController>();
+        if (robo != null)
         {
             robo.ColetarMoeda();
             Destroy(gameObject);
